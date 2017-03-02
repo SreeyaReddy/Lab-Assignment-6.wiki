@@ -24,6 +24,8 @@ Here we can see that application is not given access to location.
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/locaccess.PNG)
 
+Then we can run the application and get alert message which needs location access.After pressing OK, app loads the marker at Lat= 0 and Lang = 0 position.Now we have to turn on location service then we can see home screen and then app will not throw alert but directly place marker on current GPS location.
+
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/maps.PNG)
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/1.jpeg)
