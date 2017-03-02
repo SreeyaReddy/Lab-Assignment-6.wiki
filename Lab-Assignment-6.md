@@ -20,6 +20,7 @@ Application is not installed and we can see if there are any permissions.
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/apps.PNG)
 
+Here we can see that application is not given access to location.
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/locaccess.PNG)
 
