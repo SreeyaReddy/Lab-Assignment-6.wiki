@@ -16,6 +16,8 @@ Maps application is implemented which will give my current location.It also give
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/home.PNG)
 
+Application is not installed and we can see if there are any permissions.
+
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/apps.PNG)
 
 
