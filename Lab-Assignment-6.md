@@ -12,9 +12,7 @@ GVR Audio engine
 
 ## Smart watch App:
 
-Maps application is implemented which will give my current location.It also gives precise location of the user based on GPS location of the phone.When Application is started we can see it does not have access to location.Application is not installed and we can see if there are any permissions.
-
-Screenshots:
+Maps application is implemented which will give my current location.It also gives precise location of the user based on GPS location of the phone.When Application is started we can see it does not have access to location.
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/home.PNG)
 
