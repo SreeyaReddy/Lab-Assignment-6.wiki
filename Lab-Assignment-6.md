@@ -10,3 +10,4 @@ Screenshots:
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/1.jpeg)
 
+![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/2.jpeg)
