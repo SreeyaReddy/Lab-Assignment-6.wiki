@@ -28,6 +28,10 @@ Then we can run the application and get alert message which needs location acces
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/maps.PNG)
 
+## Google Cardboard:
+
+Created a video player for the videos shot in 360 degreee view but in MONO format instead of over-under format. Here we see entire video in panaromic form if it is played by a normal video player but in VrView widget player plays this video providing user a 360 degree view and it tracks the head movement.
+
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/1.jpeg)
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/2.jpeg)
