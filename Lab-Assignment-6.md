@@ -1,3 +1,19 @@
+# Lab Assignment 6
+
+## Objective:
+
+The main aim of this tutorial is to develop a Cardboard App: 360 Video Viewer with an additional feature and also to create an innovative application and deploy it on smart watch emulator.
+
+## Software's/API Used:
+
+Android Studio
+VR 360 video player
+GVR Audio engine
+
+## Smart watch App:
+
+Maps application is implemented which will give my current location.It also gives precise location of the user based on GPS location of the phone.When Application is started we can see it does not have access to location.Application is not installed and we can see if there are any permissions.
+
 Screenshots:
 
 ![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/home.PNG)
