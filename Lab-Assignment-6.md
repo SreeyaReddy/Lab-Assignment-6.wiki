@@ -10,6 +10,14 @@ Android Studio
 VR 360 video player
 GVR Audio engine
 
+## Wireframes:
+
+![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/w1.png)
+
+![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/w2.png)
+
+![](https://github.com/SreeyaReddy/Lab-Assignment-6/blob/master/Documentation/w3.jpg)
+
 ## Smart watch App:
 
 Maps application is implemented which will give my current location.It also gives precise location of the user based on GPS location of the phone.When Application is started we can see it does not have access to location.
