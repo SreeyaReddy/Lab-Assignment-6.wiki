@@ -48,4 +48,4 @@ Created a video player for the videos shot in 360 degreee view but in MONO forma
 
 
 
-### Source Code Link: https://github.com/SreeyaReddy/Lab
+### Source Code Link: https://github.com/SreeyaReddy/ASE-Tutorials/tree/master/Lab%20Assignment%206/VideoApplication
